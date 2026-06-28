@@ -3374,7 +3374,7 @@
 			(justify left bottom)
 		)
 		(uuid "11585906-0335-401c-8728-e7b3585e13ed")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 96.52 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3400,7 +3400,7 @@
 			(justify left bottom)
 		)
 		(uuid "1e313131-46a2-4921-8c5e-8e94febc1f91")
-		(property "Net Class" "USB_D"
+		(property "Netclass" "USB_D"
 			(at 130.81 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3425,7 +3425,7 @@
 			(justify left bottom)
 		)
 		(uuid "3620395e-af94-4f29-99a8-d65579443d3a")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 120.65 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3451,7 +3451,7 @@
 			(justify left bottom)
 		)
 		(uuid "4f4aa114-96ae-43af-94e0-f43cae839e81")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 152.4 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3477,7 +3477,7 @@
 			(justify left bottom)
 		)
 		(uuid "6edc23a8-3960-4284-ad56-ed214ad2185b")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 184.15 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3503,7 +3503,7 @@
 			(justify right bottom)
 		)
 		(uuid "71149a85-2b82-4a9b-a0d8-ec962670b294")
-		(property "Net Class" "USB_D"
+		(property "Netclass" "USB_D"
 			(at 118.11 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3528,7 +3528,7 @@
 			(justify left bottom)
 		)
 		(uuid "7cf32bb9-bece-4aaa-9686-d8b29d2e655f")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 218.44 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3554,7 +3554,7 @@
 			(justify left bottom)
 		)
 		(uuid "e796c0fe-7244-4384-ad91-5ab7ebde8135")
-		(property "Net Class" "USB_D"
+		(property "Netclass" "USB_D"
 			(at 118.11 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3579,7 +3579,7 @@
 			(justify right bottom)
 		)
 		(uuid "f76c5b12-7049-478e-bd80-f6f59a99d0f6")
-		(property "Net Class" "USB_D"
+		(property "Netclass" "USB_D"
 			(at 130.81 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)

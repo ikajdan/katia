@@ -2609,7 +2609,7 @@
 			(justify left bottom)
 		)
 		(uuid "570c02e9-b988-4a48-8d3e-8214ef6389f4")
-		(property "Net Class" "LED_DATA"
+		(property "Netclass" "LED_DATA"
 			(at 68.58 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2635,7 +2635,7 @@
 			(justify left bottom)
 		)
 		(uuid "95861cf3-5b11-4351-a62a-bf40db1ad888")
-		(property "Net Class" "LED_DATA"
+		(property "Netclass" "LED_DATA"
 			(at 88.9 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
