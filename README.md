@@ -168,22 +168,36 @@ Plug in the USB cable into each half of the keyboard, and check if it is recogni
 
 ## Firmware
 
-The keyboard firmware is based on [QMK Firmware](https://qmk.fm/). The existing Crkbd firmware can be used, but it has a different key mapping, so the keymap must be adjusted accordingly.
+The keyboard firmware is based on [QMK Firmware](https://qmk.fm/). A precompiled firmware binary is available in the release assets.
+To build the firmware from source, follow the [QMK documentation](https://docs.qmk.fm/#/newbs_getting_started).
+
+To flash the firmware:
+
+1. Put the keyboard half into bootloader mode.
+2. It will appear as a USB mass-storage device.
+3. Drag and drop the firmware binary onto the device.
+
+The same firmware binary is used for both halves.
+
+> [!NOTE]
+> When connected via USB, each half of the keyboard is detected as a separate device. Flash the firmware to **both halves**.
+
+### Entering the bootloader
+
+Bootloader mode can be entered in several ways, including:
+
+* **Bootmagic:** Hold the Bootmagic key while connecting the USB cable. With the default keymap, this is the `Q` position on the left half and the `P` position on the right half.
+* **Manual:** While holding down the **BOOT** button, press the **RESET** button. Both buttons are located on the bottom side of the PCB.
 
 ### Keymap layers
 
-The recommended firmware layout uses three logical keymap layers, shown below. This is a practical starting point for the board, but the final keymap is up to personal preference.
+The default firmware layout uses three logical keymap layers, shown below. This is a practical starting point for the board, but the final keymap is up to personal preference.
 
 <img width="1774" height="687" alt="layer0" src="https://github.com/user-attachments/assets/bca3d1a1-aaea-4538-8e20-70d6650846aa" />
 
 <img width="1774" height="687" alt="layer1" src="https://github.com/user-attachments/assets/982dda3c-3392-4939-8b4b-6cc6e6f88abc" />
 
 <img width="1774" height="687" alt="layer2" src="https://github.com/user-attachments/assets/0d70b2b8-4efe-4f7e-af85-67f97f37c35f" />
-
-To flash the keyboard firmware, follow build instructions available at [QMK Firmware Getting Started](https://docs.qmk.fm/newbs_getting_started).
-
-> [!NOTE]
-> When plugged in via USB cable, each half of the keyboard will appear as a separate device. Make sure to flash the firmware to both halves.
 
 ## License
 
