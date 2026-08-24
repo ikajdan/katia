@@ -886,7 +886,7 @@
           "show": false
         }
       ],
-      "filter_string": "led",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -951,16 +951,12 @@
       "katia"
     ],
     [
-      "089db7cd-2934-428b-a62a-55e0735649ba",
-      "Left Board"
-    ],
-    [
       "50d96a5e-3d25-4129-9495-15388c76587f",
       "Right Board"
     ],
     [
-      "56445168-0ba8-4445-bf0b-4bc675fdb57d",
-      "Flash"
+      "089db7cd-2934-428b-a62a-55e0735649ba",
+      "Left Board"
     ],
     [
       "364701ca-c0a6-43f9-8444-ed2021756e6c",
@@ -981,11 +977,15 @@
     [
       "109c87e7-e271-4132-84ce-4a528ef290f8",
       "USB"
+    ],
+    [
+      "56445168-0ba8-4445-bf0b-4bc675fdb57d",
+      "Flash"
     ]
   ],
   "text_variables": {
-    "DATE": "2026-06-06",
-    "REVISION": "1.1"
+    "DATE": "2026-08-24",
+    "REVISION": "1.2"
   },
   "tuning_profiles": {
     "meta": {

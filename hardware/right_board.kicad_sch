@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Katia Keyboard")
-		(date "2026-06-06")
+		(date "2026-08-24")
 		(rev "${REVISION}")
 		(company "Author: I. Kajdan")
 	)
@@ -7814,7 +7814,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "DESD5V0U1BB-7"
+		(property "Value" "LKE05D5-B"
 			(at 195.58 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7836,7 +7836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C3001672.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2984825.pdf"
 			(at 193.04 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7858,7 +7858,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C3001672"
+		(property "JLCPCB Part #" "C2984825"
 			(at 193.04 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -15442,7 +15442,7 @@
 			)
 			(project "katia"
 				(path "/4cc5d416-57f5-4147-8183-e03ae6b1198a/50d96a5e-3d25-4129-9495-15388c76587f"
-					(page "#")
+					(page "8")
 				)
 			)
 			(project ""
@@ -15507,7 +15507,7 @@
 			)
 			(project "katia"
 				(path "/4cc5d416-57f5-4147-8183-e03ae6b1198a/50d96a5e-3d25-4129-9495-15388c76587f"
-					(page "#")
+					(page "7")
 				)
 			)
 			(project ""
@@ -15622,7 +15622,7 @@
 			)
 			(project "katia"
 				(path "/4cc5d416-57f5-4147-8183-e03ae6b1198a/50d96a5e-3d25-4129-9495-15388c76587f"
-					(page "#")
+					(page "6")
 				)
 			)
 			(project ""

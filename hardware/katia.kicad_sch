@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Katia Keyboard")
-		(date "2026-06-06")
+		(date "2026-08-24")
 		(rev "${REVISION}")
 		(company "Author: I. Kajdan")
 	)
@@ -51,7 +51,7 @@
 		(instances
 			(project "katia"
 				(path "/4cc5d416-57f5-4147-8183-e03ae6b1198a"
-					(page "1")
+					(page "3")
 				)
 			)
 		)

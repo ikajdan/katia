@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "USB")
-		(date "2026-06-06")
+		(date "2026-08-24")
 		(rev "${REVISION}")
 		(company "Author: I. Kajdan")
 	)
@@ -4937,7 +4937,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM18EG471SH1D"
+		(property "Value" "BLM18EG471SZ1D"
 			(at 135.89 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4958,7 +4958,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2304140030_muRata-BLM18EG471SH1D_C440131.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C710366.pdf"
 			(at 135.89 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4979,7 +4979,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C440131"
+		(property "JLCPCB Part #" "C710366"
 			(at 135.89 91.44 90)
 			(hide yes)
 			(show_name no)
