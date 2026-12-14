@@ -21,16 +21,18 @@
   <a href="#license">License</a>
 </p>
 
-Katia is a split mechanical keyboard with 6 by 3 column staggered keys and 3 thumb keys, based on the Crkbrd design.
+Katia is a split mechanical keyboard based on the Crkbrd design, with a 6 by 3 column-staggered key layout and 3 thumb keys on each half.
 
-Compared to the original Crkbrd, Katia features 4-layer PCB stackup, which allows for better routing and thus, better signal integrity.
+Compared to the original Crkbrd, Katia features a 4-layer PCB stackup, which allows for better routing and improved signal integrity. For the rationale behind the redesign, read [Katia: A PCB Redesign of the Corne Keyboard](https://kajdan.pm/posts/katia-keyboard-design/).
 
 The design is intended to be used with hot-swap sockets for Cherry MX switches. The switches are backlit with individually addressable LEDs.
 
-All the mechanical components are kept in the same position as in the original project. This allows for easy replacement of the PCB in existing Crkbrd cases, or to use the existing Crkbrd cases and plates with the new PCB.
+All mechanical components remain in the same positions as in the original design. This makes it easy to replace the PCB in an existing Crkbrd case or use existing Crkbrd cases and plates with the new PCB.
+
+To build your own Katia, follow the [Katia Assembly and Bring-up Guide](https://kajdan.pm/posts/katia-keyboard-assembly-and-bring-up/).
 
 <p align="center">
-  <img alt="Assembled Katia keyboard" src="https://github.com/user-attachments/assets/3e41deea-1eca-430a-84d3-79ce1477c406" width="900" height="auto"/>
+  <img alt="Assembled Katia keyboard" src="https://github.com/user-attachments/assets/59cb1c00-eb59-4341-afe0-ad18bb254d58" width="1920" height="auto"/>
 </p>
 
 ## Hardware
@@ -39,18 +41,18 @@ The PCB stackup consists of four layers:
 
 - Top layer: Signal
 - Second layer: Ground plane
-- Third layer: Power and Signal
+- Third layer: Power and signal
 - Bottom layer: Signal
 
-The top layer is used for differential pair routing for USB data lines, as well as for some of the components. The second layer is a dedicated ground plane. The third one is used for power distribution and some signal routing. The bottom layer is used for routing the remaining signals.
+The top layer is used for routing the USB data lines as a differential pair and for placing some components. The second layer is a dedicated ground plane. The third layer is used for power distribution and some signal routing. The bottom layer is used for routing the remaining signals.
 
-| Left Side                                                                                                                          | Right Side                                                                                                                         |
-|------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Left Side                                                                                                                                 | Right Side                                                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | <img width="1423" height="999" alt="layout_left" src="https://github.com/user-attachments/assets/b7ef4739-1a15-4ba0-b4bf-38e35d595840" /> | <img width="1423" height="999" alt="layout_right" src="https://github.com/user-attachments/assets/93daff3f-6e8c-40d9-91d9-8a793b1126be" /> |
 
 ### Design improvements
 
-The following issues were found in the original Crkbrd PCB design, which have been addressed in this redesign.
+The following improvements address issues found in the original Crkbrd PCB design.
 
 #### USB differential pair routing
 
@@ -62,16 +64,16 @@ The following issues were found in the original Crkbrd PCB design, which have be
 
 #### Grounding and EMI control
 
-- Added a dedicated ground plane layer.
+- Added a dedicated ground-plane layer.
 - Preserved continuous ground planes wherever possible to ensure low-impedance return paths.
 - Added stitching vias between ground planes to minimize loop area and support high-frequency return currents.
 - Added ground pours adjacent to signal routes to reduce crosstalk and radiated EMI.
-- Reduced ground-plane clearance to improve EMI performance, while still staying within standard PCB fabrication capabilities.
+- Reduced ground-plane clearance to improve EMI performance while remaining within standard PCB fabrication capabilities.
 - Rerouted signals to avoid long, parallel trace runs.
 - Moved decoupling capacitors closer to IC power pins.
 - Added ferrite beads on power rails for high-frequency noise suppression.
 - Increased local decoupling on power rails, including near flash and LED ICs.
-- Pulled MCU RUN pin up to IOVDD.
+- Pulled the MCU's RUN pin up to IOVDD.
 
 #### ESD and short-circuit protection
 
@@ -82,7 +84,7 @@ The following issues were found in the original Crkbrd PCB design, which have be
 
 #### Miscellaneous design improvements
 
-- Replaced the LED drive solution with a dedicated level shifter. This slightly increases the BOM cost, but improves LED brightness and eliminates power loss from the drop-down diode.
+- Replaced the LED drive solution with a dedicated level shifter. This slightly increases the BOM cost, but improves LED brightness and eliminates power loss from the voltage drop across the diode.
 - Improved the mechanical stability of the jack connector.
 
 #### Manufacturability and testability
@@ -94,77 +96,17 @@ The following issues were found in the original Crkbrd PCB design, which have be
 - Added a dedicated Tag-Connect footprint for programming.
 - Added manufacturer part numbers for LCSC components to streamline BOM generation and ordering.
 
-### Ordering and Assembly
+### Case
 
-The PCB production files are available in the [release assets](https://github.com/ikajdan/katia/releases/latest). The design rules have been set to match standard 4-layer PCB manufacturing capabilities.
-
-### PCB
-
-A complete bill of materials (BOM) and pick-and-place files are provided for easy ordering and assembly.
-
-When ordering the PCB assembly from a fabrication house, make sure to select the following options:
-
-- Base Material: FR-4
-- Layers: 4
-- Product Type: Industrial/Consumer electronics
-- **Different Design: 2**
-- **Delivery Format: Panel by Customer**
-- PCB Thickness: 1.6mm
-- Specify Stackup: No requirement
-- Impedance Control: No requirement
-- Material Type: TG135
-- Via Covering: Plugged
-- Outer Copper Weight: 1 oz
-- Inner Copper Weight: 0.5 oz
-- Blind Slot: No
-- Min via hole size/diameter: 0.3mm/(0.4/0.45mm)
-
-All other options can be left at default values. Choose the solder mask and silkscreen colors as desired.
-
-<img width="2251" height="759" alt="pcb_render_top" src="https://github.com/user-attachments/assets/8bb79a04-3ddf-4a63-9e87-425ae161a432" />
-
-<p align="center"><em>PCB top render.</em></p>
-
-<img width="2251" height="759" alt="pcb_render_bottom" src="https://github.com/user-attachments/assets/afe6d479-a08f-4085-b5a2-e7495adfd347" />
-
-<p align="center"><em>PCB bottom render.</em></p>
-
-### Solder Paste Stencil
-
-When ordering the solder paste stencil from a fabrication house, make sure to select the bottom layer, as the keyboard is assembled from the bottom side:
-
-- Thickness: Select by fabrication house recommendation
-- **Stencil Side: Bottom**
-- Nano-Coating No
-- Ultrasonic-resistant adhesive: No
-
-### Components
-
-The bill of materials includes manufacturer part numbers for easy ordering from [LCSC](https://lcsc.com/).
+If you prefer a stiffer switch plate, you can have it laser-cut from acrylic or manufactured from FR-4 instead of 3D-printing it.
+Use `katia-case.stl` and `katia-plate.stl` provided in the release assets to 3D-print the bottom and top parts of the case.
 
 > [!NOTE]
-> Hot-swap sockets and mechanical switches are not included in the BOM. They can be ordered separately from various suppliers.
-
-At the time of writing, the total cost of the components for sourcing all parts for both halves of five keyboards should be around $60.
-
-When ordering the components just for one keyboard, make sure to adjust the quantities accordingly and order some spare parts for potential assembly errors (especially for LEDs, buttons, and connectors).
-
-### Assembly
-
-While the keyboard can be assembled by hand, it is recommended to use a professional PCB assembly service to ensure high-quality solder joints and proper component placement.
+> Print each file twice: once as provided and once mirrored for the opposite half of the keyboard.
 
 <p align="center">
-  <img width="1260" height="948" alt="pcb_photo" src="https://github.com/user-attachments/assets/6fe131ce-f7d4-43ff-a904-7ef036c52884" />
+  <img alt="Katia keyboard case" src="https://github.com/user-attachments/assets/217ba1f1-11e8-47e1-bcbe-dc2314cc42fd" width="1920" height="auto"/>
 </p>
-
-<p align="center"><em>Assembled PCB.</em></p>
-
-If assembling by hand, first apply solder paste to the PCB using the provided stencil. Then, place all surface-mount components using tweezers or a pick-and-place tool. Finally, reflow solder the components using a hot air rework station or a reflow oven. Omit the hot-swap sockets, jack connectors, and LEDs during the reflow process, as they are not designed to withstand high temperatures. After reflowing the other components, check the solder joints and fix any issues using a soldering iron.
-
-Plug in the USB cable into each half of the keyboard, and check if it is recognized by the computer. If everything is working correctly, you can then solder the LEDs, jack connectors, and hot-swap sockets using a standard soldering iron. Finally, insert the mechanical switches into the hot-swap sockets and connect the two halves of the keyboard using a TRS cable.
-
-> [!WARNING]
-> Do not plug in or unplug the interconnect jack between the two keyboard halves while the keyboard is powered. Hot-plugging can cause electrical damage to the PCB and components. Always disconnect power before handling the communication cable.
 
 ## Firmware
 
@@ -184,20 +126,10 @@ The same firmware binary is used for both halves.
 
 ### Entering the bootloader
 
-Bootloader mode can be entered in several ways, including:
+You can enter bootloader mode in either of the following ways:
 
-* **Bootmagic:** Hold the Bootmagic key while connecting the USB cable. With the default keymap, this is the `Q` position on the left half and the `P` position on the right half.
-* **Manual:** While holding down the **BOOT** button, press the **RESET** button. Both buttons are located on the bottom side of the PCB.
-
-### Keymap layers
-
-The default firmware layout uses three logical keymap layers, shown below. This is a practical starting point for the board, but the final keymap is up to personal preference.
-
-<img width="1774" height="687" alt="layer0" src="https://github.com/user-attachments/assets/bca3d1a1-aaea-4538-8e20-70d6650846aa" />
-
-<img width="1774" height="687" alt="layer1" src="https://github.com/user-attachments/assets/982dda3c-3392-4939-8b4b-6cc6e6f88abc" />
-
-<img width="1774" height="687" alt="layer2" src="https://github.com/user-attachments/assets/0d70b2b8-4efe-4f7e-af85-67f97f37c35f" />
+- **Bootmagic:** Hold the Bootmagic key while connecting the USB cable. With the default keymap, this is the `Q` position on the left half and the `P` position on the right half.
+- **Manual:** While holding down the **BOOT** button, press the **RESET** button. Both buttons are located on the underside of the PCB.
 
 ## License
 
